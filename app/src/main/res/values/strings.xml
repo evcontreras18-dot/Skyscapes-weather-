@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SkyScape</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_forecast">Forecast</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_settings">Settings</string>
+    <string name="live_gps">Live GPS</string>
+    <string name="search_location_hint">Search city or place…</string>
+    <string name="recenter_gps">Recenter to GPS</string>
+    <string name="preview_scene">3D Scene</string>
+    <string name="preview_banner">Previewing 3D scene • Tap to return to live weather</string>
+    <string name="location_permission_title">Live Location Weather</string>
+    <string name="location_permission_desc">Allow location access to render real-time 3D weather models directly over your current map location.</string>
+    <string name="grant_location">Enable Live GPS</string>
+    <string name="hourly_forecast">24-Hour Outlook</string>
+    <string name="weekly_forecast">Weekly Forecast</string>
+    <string name="temperature_trend">7-Day Temperature &amp; Rain Trend</string>
+</resources>

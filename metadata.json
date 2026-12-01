@@ -1,0 +1,6 @@
+{
+  "name": "SkyScape",
+  "description": "Live 3D weather map with animated atmospheric models, real-time GPS tracking, and 7-day forecasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
